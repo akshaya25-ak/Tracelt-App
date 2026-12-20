@@ -1,16 +1,59 @@
-# React + Vite
+# 🔍 TraceIt – Lost & Found Network
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+TraceIt is a Lost & Found web application built using React and JavaScript. It aims to connect people who have lost their belongings with people who have found them.
 
-Currently, two official plugins are available:
+## 🎯 Project Objective
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+To develop a user-friendly, multi-page web application while gaining practical experience in React development.
 
-## React Compiler
+## ✨ Intended Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User login and registration
+- Report lost and found items
+- Browse reported items
+- Submit claim requests
+- Track item reports
+- User-friendly navigation
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React JS
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git and GitHub
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+`git clone https://github.com/akshaya25-ak/Tracelt-App.git`
+
+Install dependencies:
+
+`npm install`
+
+Run the application:
+
+`npm run dev`
+
+## 📚 Learning Objectives
+
+- React components
+- React Hooks
+- State management
+- Event handling
+- Form handling
+- React Router
+- Context API
+
+## 👩‍💻 Developer
+
+**Akshaya R**
+
+Full Stack Development Learner
+
+Error Makes Clever – Week 6 Project
+
+GitHub: https://github.com/akshaya25-ak
